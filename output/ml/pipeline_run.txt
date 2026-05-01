@@ -1,0 +1,14 @@
+2026-05-01 01:00:46,974 INFO Loading features parquet
+2026-05-01 01:00:46,997 INFO rows=4381 cols=86
+2026-05-01 01:00:47,001 INFO ==== CV  target=Revenue ====
+2026-05-01 01:00:47,604 INFO   lgb_l1     Revenue  H90    MAE=424296  RMSE=550112  R2=0.458  (0.6s)
+2026-05-01 01:00:48,149 INFO   xgb_mae    Revenue  H90    MAE=425979  RMSE=543754  R2=0.471  (0.5s)
+2026-05-01 01:00:48,371 INFO   lgb_l1     Revenue  H180   MAE=591385  RMSE=799421  R2=0.573  (0.2s)
+2026-05-01 01:00:48,835 INFO   xgb_mae    Revenue  H180   MAE=571055  RMSE=769353  R2=0.605  (0.5s)
+2026-05-01 01:00:49,149 INFO   lgb_l1     Revenue  H365   MAE=652148  RMSE=886470  R2=0.720  (0.3s)
+2026-05-01 01:00:49,605 INFO   xgb_mae    Revenue  H365   MAE=656241  RMSE=891838  R2=0.716  (0.5s)
+2026-05-01 01:00:50,208 INFO   lgb_l1     Revenue  H548   MAE=600134  RMSE=786590  R2=0.743  (0.6s)
+2026-05-01 01:00:50,802 INFO   xgb_mae    Revenue  H548   MAE=608527  RMSE=806699  R2=0.730  (0.6s)
+2026-05-01 01:00:50,804 INFO ==== Per-fold prophet_full preds  target=Revenue ====
+01:00:51 - cmdstanpy - INFO - Chain [1] start processing
+01:00:51 - cmdstanpy - INFO - Chain [1] done processing

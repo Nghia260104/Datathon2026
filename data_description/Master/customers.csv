@@ -1,0 +1,8 @@
+column_name, type, description
+customer_id, int, primary key
+zip, int, postal code
+city, str, city of customer
+signup_date, date, sign up date of customer
+gender, str, gender (nullable)
+age_group, str, age group (nullable)
+acquisition_channel, str, acquisition channel (nullable)

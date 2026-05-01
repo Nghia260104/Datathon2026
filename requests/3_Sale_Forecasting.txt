@@ -1,0 +1,41 @@
+Business Context
+You are a Data Scientist at a Vietnamese fashion e-commerce company. The business requires accurate demand forecasting at a granular level to optimize inventory allocation, plan promotions, and manage logistics nationwide.
+
+Problem Definition
+Forecast the Revenue column for the time period specified in sales_test.csv.
+Each row in the test set represents a unique (Date, Revenue, COGS) triplet during the period from January 1, 2023, to July 1, 2024.
+
+Data Split
+```csv (Separated by semicolon)
+Split; File; Time Period
+Train; sales.csv; July 4, 2012 – December 31, 2022
+Test; sales_test.csv; January 1, 2023 – July 1, 2024
+```
+sales_test.csv is not given.
+
+Evaluation Metrics
+Submissions are evaluated based on three metrics:
+    - Mean Absolute Error (MAE):
+        $MAE = \frac{1}{n}\sum^n_{i=1}|F_i - A_i|$
+    - Root Mean Squared Error (RMSE):
+        $RMSE = \sqrt{\frac{1}{n}\sum^n_{i=1}(F_i - A_i)^2}$
+    - $R^2$ (Coefficient of Determination):
+        $R^2 = 1 - \frac{\sum^n_{i=1}(A_i - F_i)^2}{A_i - \bar{A}}$
+In these formulas, $F_i$ is the predicted value, $A_i$ is the actual value, and $\bar{A}$ is the mean of the actual values. Lower MAE and RMSE indicate better performance; a higher $R^2$ (ideally close to 1) is preferred.
+
+Submission Format
+Submit a submission.csv file with the following columns:
+Rows in submission.csv must maintain the exact order as seen in sample_submission.csv. Do not re-sort or shuffle the data.
+
+```csv
+Date,Revenue,COGS
+2023-01-01,26607.2,2585.15
+2023-01-02,1007.89,163.0
+2023-01-03,1089.51,821.12
+...
+```
+
+Constraints
+    - No External Data: All features must be engineered solely from the provided data files.
+    - Reproducibility: Attach your complete source code. Set a random seed where necessary to ensure consistent results.
+    - Explainability: Your report must include a section explaining the primary revenue drivers identified by the model (e.g., feature importances, SHAP values, or partial dependence plots). Translate the model's findings into clear business language.

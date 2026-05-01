@@ -1,0 +1,56 @@
+2026-05-01 09:14:10,649 INFO Loading features parquet
+2026-05-01 09:14:10,913 INFO ==== SHAP for Revenue ====
+2026-05-01 09:14:12,268 INFO   refit Revenue  n_train=3103  best_iter=2000  feats=75
+2026-05-01 09:14:14,029 INFO   SHAP matrix shape=(748, 75)  base_value=15.0697
+2026-05-01 09:14:15,073 INFO   PDPs over 748 reference rows
+2026-05-01 09:14:18,052 INFO ==== SHAP for COGS ====
+2026-05-01 09:14:19,247 INFO   refit COGS  n_train=3103  best_iter=2000  feats=75
+2026-05-01 09:14:21,171 INFO   SHAP matrix shape=(748, 75)  base_value=14.9338
+2026-05-01 09:14:22,212 INFO   PDPs over 748 reference rows
+2026-05-01 09:14:25,479 INFO Top SHAP features (head):
+                    feature  mean_abs_shap  target
+               cogs_lag_365       0.156527 Revenue
+            orders_template       0.080884 Revenue
+           inv_sell_through       0.077566 Revenue
+    days_since_regime_break       0.072676 Revenue
+                rev_lag_730       0.059949 Revenue
+                        day       0.054492 Revenue
+           rev_roll7_lag730       0.039206 Revenue
+                rev_lag_365       0.039137 Revenue
+promo_days_since_last_start       0.021781 Revenue
+           rev_roll7_lag365       0.019397 Revenue
+               cogs_lag_365       0.180322    COGS
+           inv_sell_through       0.096154    COGS
+            orders_template       0.090067    COGS
+    days_since_regime_break       0.064719    COGS
+                        day       0.062830    COGS
+                rev_lag_365       0.028950    COGS
+               cogs_lag_730       0.024955    COGS
+                rev_lag_730       0.024761    COGS
+                       year       0.018546    COGS
+           rev_roll7_lag365       0.016368    COGS
+2026-05-01 09:14:25,492 INFO Driver summary:
+ target                 feature   value_lo  value_hi  pred_at_lo_mvnd  pred_at_hi_mvnd  delta_pct_of_mean
+   COGS         orders_template    65.9000  422.8720            2.434            3.842              42.55
+   COGS        inv_sell_through     0.0808    0.1901            2.602            3.511              29.28
+   COGS days_since_regime_break -1527.7100 2000.5300            3.633            3.152             -14.50
+   COGS           inv_fill_rate     0.9551    0.9677            3.362            3.240              -3.76
+   COGS                     dow     0.0000    6.0000            3.309            3.225              -2.57
+   COGS        inv_stockout_pct     0.6348    0.7070            3.275            3.240              -1.06
+   COGS                near_tet     0.0000    1.0000            3.265            3.272               0.20
+   COGS  promo_max_pct_discount     0.0000   20.0000            3.265            3.269               0.11
+   COGS          promo_n_active     0.0000    2.0000            3.265            3.267               0.06
+   COGS    in_apr30_may1_window     0.0000    1.0000            3.265            3.267               0.05
+   COGS            is_post_2019     0.0000    1.0000            3.266            3.265              -0.01
+Revenue         orders_template    65.9000  422.8720            2.810            4.510              43.83
+Revenue        inv_sell_through     0.0808    0.1901            3.153            4.074              25.55
+Revenue days_since_regime_break -1527.7100 2000.5300            4.291            3.667             -16.10
+Revenue                     dow     0.0000    6.0000            3.867            3.777              -2.35
+Revenue  promo_max_pct_discount     0.0000   20.0000            3.819            3.774              -1.19
+Revenue           inv_fill_rate     0.9551    0.9677            3.878            3.833              -1.18
+Revenue        inv_stockout_pct     0.6348    0.7070            3.809            3.786              -0.61
+Revenue                near_tet     0.0000    1.0000            3.816            3.831               0.39
+Revenue          promo_n_active     0.0000    2.0000            3.818            3.803              -0.38
+Revenue    in_apr30_may1_window     0.0000    1.0000            3.817            3.818               0.02
+Revenue            is_post_2019     0.0000    1.0000            3.818            3.817              -0.02
+2026-05-01 09:14:25,492 INFO Done. Files in D:\Works\Datathon2026\output\explain

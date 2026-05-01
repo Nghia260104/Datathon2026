@@ -1,0 +1,25 @@
+The scoring is determined by two components: model performance on Kaggle and the quality of the technical report.
+
+Scoring Overview:
+```csv (Separated by semicolon)
+Component, Description, Max score
+Model Performance; Based on MAE, RMSE, and $R^2$ scores on the test set (Kaggle leaderboard), relative ranking compared to other submissions; 12
+Technical Report; Quality of the pipeline (feature engineering, cross-validation, leakage handling), model interpretability via SHAP / feature importance, compliance with stated constraints; 8
+Total Max;;20
+```
+
+Detailed Grading Rubric
+```csv (Separated by semicolon)
+Component; Score Range; Description
+Model Performance (12 pts); 10–12 pts; Top leaderboard ranking, low MAE and RMSE, high $R^2$.
+;5–9 pts;Average performance, model is functional but not fully optimized.
+;3–4 pts;Valid submission but poor performance, baseline score level.
+Technical Report (8 pts); 7–8 pts; Clear pipeline, time-series consistent cross-validation, specific model explanation using SHAP or equivalent, full compliance with all constraints.
+;4–6 pts; Adequate pipeline, qualitative rather than quantitative explanations, some constraints not explicitly handled.
+;0–3 pts;Lacks explanation, fails to control for leakage, or results are non-reproducible.
+```
+
+Disqualification Criteria: Submissions will be disqualified if they violate any of the following constraints:
+    - Using Revenue/COGS from the test set as features.
+    - Using external data outside of the provided dataset.
+    - Failure to attach source code or providing results that are not reproducible.

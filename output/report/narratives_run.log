@@ -1,0 +1,14 @@
+2026-05-01 09:41:29,381 INFO Starting narratives engine
+2026-05-01 09:41:29,381 INFO Loading raw data
+2026-05-01 09:41:30,262 INFO -> thread_1_revenue_margin
+2026-05-01 09:41:30,465 INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-01 09:41:30,465 INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-01 09:41:30,506 INFO -> thread_2_cohorts_ltv
+2026-05-01 09:41:31,059 INFO -> thread_3_geography
+2026-05-01 09:41:31,420 INFO -> thread_4_category_pareto
+2026-05-01 09:41:31,678 INFO -> thread_5_promo_roi
+2026-05-01 09:41:31,939 INFO -> thread_6_inventory
+2026-05-01 09:41:32,323 INFO -> thread_7_returns_reviews
+2026-05-01 09:41:32,597 INFO -> thread_8_web_funnel
+2026-05-01 09:41:32,851 INFO Saved D:\Works\Datathon2026\output\report\narratives.json
+2026-05-01 09:41:32,851 INFO Saved D:\Works\Datathon2026\output\report\analysis_report.md

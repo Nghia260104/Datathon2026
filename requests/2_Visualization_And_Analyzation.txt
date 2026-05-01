@@ -1,0 +1,20 @@
+Explore the dataset to uncover meaningful business insights. This section will be evaluated based on your creativity, analytical depth, and presentation quality. There is no single correct answer—the judges will be assessing each team's ability to master data storytelling.
+
+Free on choosing analytical perspectiveson dataset. The submission should include:
+- Visualizations: Create visual charts, graphs, maps, or dashboards to represent patterns, trends, and relationships within the data. Each visual must include a clear title, properly labeled axes, and appropriate legends.
+- Analysis: Provide a written explanation to accompany each visualization, including:
+    - A description of what the chart displays and why this specific perspective is important.
+    - Key findings supported by specific data points and metrics.
+    - Business implications or actionable recommendations based on the analysis.
+
+Grading criteria: Submissions are evaluated based on four levels of analysis. Each higher level incorporates and builds upon the foundations of the lower levels.
+
+```csv (Separated by semicolon)
+Level; Question; The Judges look for
+Descriptive; What happened?; Accurate summary statistics, clearly labeled charts, and correct data aggregation.
+Diagnostic; Why did it happen?; Causal hypotheses, segment comparisons, and identification of anomalies supported by evidence.
+Predictive; What is likely to happen?; Trend extrapolation, seasonality analysis, and analysis of leading indicators.
+Prescriptive; What should we do?; Data-driven business recommendations and quantified trade-offs.
+```
+
+Submissions that consistently achieve the Prescriptive level across multiple analyses will receive the highest scores.

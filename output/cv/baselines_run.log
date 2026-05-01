@@ -1,0 +1,19 @@
+2026-05-01 00:47:19,747 INFO Loading features parquet
+2026-05-01 00:47:19,772 INFO Train rows: 3833  span 2012-07-04 -> 2022-12-31
+2026-05-01 00:47:19,772 INFO Fold H90: train<=2022-10-02  test=2022-10-03..2022-12-31  (h=90)
+2026-05-01 00:47:19,772 INFO Fold H180: train<=2022-07-04  test=2022-07-05..2022-12-31  (h=180)
+2026-05-01 00:47:19,773 INFO Fold H365: train<=2021-12-31  test=2022-01-01..2022-12-31  (h=365)
+2026-05-01 00:47:19,773 INFO Fold H548: train<=2021-07-01  test=2021-07-02..2022-12-31  (h=548)
+2026-05-01 00:47:19,773 INFO ==== CV  target=Revenue ====
+2026-05-01 00:47:19,776 INFO   seasonal_naive_364           Revenue  H90    MAE=440755  RMSE=575984  R2=0.406  MAPE=23.39%  (0.0s)
+2026-05-01 00:47:19,779 INFO   seasonal_naive_364           Revenue  H180   MAE=748480  RMSE=1057564  R2=0.253  MAPE=27.93%  (0.0s)
+2026-05-01 00:47:19,785 INFO   seasonal_naive_364           Revenue  H365   MAE=863664  RMSE=1247432  R2=0.445  MAPE=27.64%  (0.0s)
+2026-05-01 00:47:19,791 INFO   seasonal_naive_364           Revenue  H548   MAE=833586  RMSE=1248988  R2=0.353  MAPE=31.54%  (0.0s)
+2026-05-01 00:47:19,796 INFO   seasonal_mean_3y             Revenue  H90    MAE=444267  RMSE=609058  R2=0.336  MAPE=22.23%  (0.0s)
+2026-05-01 00:47:19,802 INFO   seasonal_mean_3y             Revenue  H180   MAE=642109  RMSE=984208  R2=0.353  MAPE=23.82%  (0.0s)
+2026-05-01 00:47:19,813 INFO   seasonal_mean_3y             Revenue  H365   MAE=867271  RMSE=1300860  R2=0.396  MAPE=26.68%  (0.0s)
+2026-05-01 00:47:19,828 INFO   seasonal_mean_3y             Revenue  H548   MAE=968573  RMSE=1382914  R2=0.207  MAPE=37.89%  (0.0s)
+2026-05-01 00:47:20,306 INFO   ets_weekly_post2019          Revenue  H90    MAE=703355  RMSE=941216  R2=-0.585  MAPE=33.14%  (0.5s)
+2026-05-01 00:47:20,424 INFO   ets_weekly_post2019          Revenue  H180   MAE=1183609  RMSE=1632022  R2=-0.778  MAPE=39.66%  (0.1s)
+2026-05-01 00:47:20,522 INFO   ets_weekly_post2019          Revenue  H365   MAE=1297354  RMSE=1666472  R2=0.009  MAPE=55.84%  (0.1s)
+2026-05-01 00:47:20,609 INFO   ets_weekly_post2019          Revenue  H548   MAE=2268647  RMSE=2533990  R2=-1.662  MAPE=124.99%  (0.1s)

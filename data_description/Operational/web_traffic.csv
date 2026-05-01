@@ -1,0 +1,8 @@
+column_name, type, description
+date, date, date of the web traffic entry
+sessions, int, number of sessions
+unique_visitors, int, number of unique visitors
+page_views, int, number of page views
+bounce_rate, float, bounce rate (as a percentage)
+avg_session_duration_sec, float, average session duration in seconds
+traffic_source, str, source of the traffic

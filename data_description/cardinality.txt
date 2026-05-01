@@ -1,0 +1,7 @@
+relationship, cardinality
+orders <-> payments, 1:1
+orders <-> shipments, 1:0 or 1:1 (shipped, delivered, returned status)
+orders <-> returns, 1:0 or 1:many (returned status)
+orders <-> reviews, 1:0 or 1:many (delivered status, ~20%)
+order_items <-> promotions, many:1 or many:0
+products <-> inventory, 1:many (1 record/product/month)

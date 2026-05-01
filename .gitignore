@@ -1,0 +1,9 @@
+tasks
+tasks/
+venv
+venv/
+
+CLAUDE.md
+plans.md
+
+.claude/

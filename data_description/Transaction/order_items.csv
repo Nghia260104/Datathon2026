@@ -1,0 +1,8 @@
+column_name, type, description
+order_id, int, order identifier (foreign key to orders.csv)
+product_id, int, product identifier (foreign key to products.csv)
+quantity, int, quantity of the product ordered
+unit_price, float, price per unit of the product
+discount_amount, float, total discount amount for the item
+promo_id, str, promotional identifier (foreign key to promotions.csv. nullable)
+promo_id_2, str, secondary promotional identifier (foreign key to promotions.csv. nullable)

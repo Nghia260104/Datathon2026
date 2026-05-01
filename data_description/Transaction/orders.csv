@@ -1,0 +1,9 @@
+column_name, type, description
+order_id, int, primary key
+order_date, date, date of the order
+customer_id, int, customer identifier (foreign key to customers.csv)
+zip, int, postal code of the shipment (foreign key to geography.csv)
+order_status, str, status of the order
+payment_method, str, method of payment
+device_type, str, type of device used for the order
+order_source, str, marketing source of the order

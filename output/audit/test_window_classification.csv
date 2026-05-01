@@ -1,0 +1,13 @@
+table,column,min_date,max_date,classification
+sales,Date,2012-07-04,2022-12-31,train-only
+sample_submission,Date,2023-01-01,2024-07-01,spans-test
+customers,signup_date,2012-01-17,2022-12-31,train-only
+promotions,start_date,2013-01-31,2022-11-18,train-only
+promotions,end_date,2013-03-01,2022-12-31,train-only
+inventory,snapshot_date,2012-07-31,2022-12-31,train-only
+web_traffic,date,2013-01-01,2022-12-31,train-only
+orders,order_date,2012-07-04,2022-12-31,train-only
+shipments,ship_date,2012-07-04,2022-12-29,train-only
+shipments,delivery_date,2012-07-06,2022-12-31,train-only
+returns,return_date,2012-07-11,2022-12-31,train-only
+reviews,review_date,2012-07-10,2022-12-31,train-only

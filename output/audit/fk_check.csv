@@ -1,0 +1,12 @@
+child,child_col,parent,parent_col,child_rows,orphans,orphan_pct
+order_items,order_id,orders,order_id,714669,0,0.0
+order_items,product_id,products,product_id,714669,0,0.0
+orders,customer_id,customers,customer_id,646945,0,0.0
+orders,zip,geography,zip,646945,0,0.0
+returns,order_id,orders,order_id,39939,0,0.0
+reviews,order_id,orders,order_id,113551,0,0.0
+payments,order_id,orders,order_id,646945,0,0.0
+shipments,order_id,orders,order_id,566067,0,0.0
+inventory,product_id,products,product_id,60247,0,0.0
+order_items.promo_id,promo_id,promotions,promo_id,276316,0,0.0
+order_items.promo_id_2,promo_id_2,promotions,promo_id,206,0,0.0

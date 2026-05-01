@@ -1,0 +1,42 @@
+{
+  "seed": 20260501,
+  "models": [
+    "seasonal_naive_364",
+    "seasonal_mean_3y",
+    "ets_weekly_post2019",
+    "prophet_full",
+    "prophet_post2019",
+    "sarima_111_111x7_post2019"
+  ],
+  "folds": [
+    {
+      "name": "H90",
+      "train_end": "2022-10-02",
+      "test_start": "2022-10-03",
+      "test_end": "2022-12-31"
+    },
+    {
+      "name": "H180",
+      "train_end": "2022-07-04",
+      "test_start": "2022-07-05",
+      "test_end": "2022-12-31"
+    },
+    {
+      "name": "H365",
+      "train_end": "2021-12-31",
+      "test_start": "2022-01-01",
+      "test_end": "2022-12-31"
+    },
+    {
+      "name": "H548",
+      "train_end": "2021-07-01",
+      "test_start": "2021-07-02",
+      "test_end": "2022-12-31"
+    }
+  ],
+  "test_window": [
+    "2023-01-01",
+    "2024-07-01"
+  ],
+  "feature_file": "D:\\Works\\Datathon2026\\output\\features\\daily_features.parquet"
+}

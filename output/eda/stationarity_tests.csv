@@ -1,0 +1,5 @@
+test,stat,pvalue,interpretation
+ADF (Revenue),-2.5250466991118206,0.10949851106912528,non-stationary
+"KPSS (Revenue, ct)",0.37570755766508046,0.01,non-stationary
+"ADF (Revenue, week-diff)",-13.668085073813497,1.477516602219e-25,stationary
+"ADF (Revenue, year-diff)",-5.578574097833551,1.4135946725523875e-06,stationary

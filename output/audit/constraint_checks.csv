@@ -1,0 +1,4 @@
+check,violations,rows,ok
+products.cogs < price,0,2412,True
+shipments only for shipped/delivered/returned,0,566067,True
+promo discount formula (single-promo items),0,276110,True

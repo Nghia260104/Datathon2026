@@ -1,0 +1,11 @@
+column_name, type, description
+promo_id, str, primary key
+promo_name, str, name of the promotion with year
+promo_type, str, type of the promotion ("percentage" or "fixed")
+discount_value, float, value of the discount (percentage value for "percentage" type and fixed amount for "fixed" type)
+start_date, date, start date of the promotion
+end_date, date, end date of the promotion
+applicable_category, str, category to which the promotion applies and nullable if it applies to all categories
+promo_channel, str, channel through which the promotion is offered (nullable)
+stackable_flag, bool, flag indicating if the promotion is stackable
+min_order_value, float, minimum order value required to avail the promotion (nullable)

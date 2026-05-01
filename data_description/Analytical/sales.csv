@@ -1,0 +1,4 @@
+column_name, type, description
+Date, date, date of the sale
+Revenue, float, total revenue from sales on that date
+COGS, float, cost of goods sold on that date

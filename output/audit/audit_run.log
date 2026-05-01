@@ -1,0 +1,131 @@
+D:\Works\Datathon2026\src\audit.py:20: DtypeWarning: Columns (6) have mixed types. Specify dtype option on import or set low_memory=False.
+  return pd.read_csv(DATA / name, **kwargs)
+Loading tables...
+Loaded: [('sales', 3833), ('sample_submission', 548), ('customers', 121930), ('geography', 39948), ('products', 2412), ('promotions', 50), ('inventory', 60247), ('web_traffic', 3652), ('orders', 646945), ('order_items', 714669), ('payments', 646945), ('shipments', 566067), ('returns', 39939), ('reviews', 113551)]
+
+=== Date ranges ===
+            table        column   rows  non_null   min_date   max_date  spans_test  max_in_test
+            sales          Date   3833      3833 2012-07-04 2022-12-31       False        False
+sample_submission          Date    548       548 2023-01-01 2024-07-01        True         True
+        customers   signup_date 121930    121930 2012-01-17 2022-12-31       False        False
+       promotions    start_date     50        50 2013-01-31 2022-11-18       False        False
+       promotions      end_date     50        50 2013-03-01 2022-12-31       False        False
+        inventory snapshot_date  60247     60247 2012-07-31 2022-12-31       False        False
+      web_traffic          date   3652      3652 2013-01-01 2022-12-31       False        False
+           orders    order_date 646945    646945 2012-07-04 2022-12-31       False        False
+        shipments     ship_date 566067    566067 2012-07-04 2022-12-29       False        False
+        shipments delivery_date 566067    566067 2012-07-06 2022-12-31       False        False
+          returns   return_date  39939     39939 2012-07-11 2022-12-31       False        False
+          reviews   review_date 113551    113551 2012-07-10 2022-12-31       False        False
+
+=== Top columns by null % ===
+            table              column   rows  nulls  null_pct   dtype
+      order_items          promo_id_2 714669 714463   99.9712  object
+       promotions applicable_category     50     40   80.0000  object
+      order_items            promo_id 714669 438353   61.3365  object
+            sales                Date   3833      0    0.0000  object
+sample_submission             Revenue    548      0    0.0000 float64
+sample_submission                COGS    548      0    0.0000 float64
+            sales                COGS   3833      0    0.0000 float64
+            sales             Revenue   3833      0    0.0000 float64
+        customers                city 121930      0    0.0000  object
+        customers         signup_date 121930      0    0.0000  object
+        customers              gender 121930      0    0.0000  object
+        customers           age_group 121930      0    0.0000  object
+        customers acquisition_channel 121930      0    0.0000  object
+        geography                 zip  39948      0    0.0000   int64
+        customers         customer_id 121930      0    0.0000   int64
+sample_submission                Date    548      0    0.0000  object
+        geography              region  39948      0    0.0000  object
+        geography            district  39948      0    0.0000  object
+         products        product_name   2412      0    0.0000  object
+         products          product_id   2412      0    0.0000   int64
+
+=== PK uniqueness ===
+     table                       pk   rows  duplicates  is_unique
+    orders                 order_id 646945           0       True
+ customers              customer_id 121930           0       True
+ geography                      zip  39948           0       True
+  products               product_id   2412           0       True
+promotions                 promo_id     50           0       True
+   returns                return_id  39939           0       True
+   reviews                review_id 113551           0       True
+  payments                 order_id 646945           0       True
+ shipments                 order_id 566067           0       True
+ inventory snapshot_date,product_id  60247           0       True
+     sales                     Date   3833           0       True
+
+=== FK validity ===
+                 child   child_col     parent  parent_col  child_rows  orphans  orphan_pct
+           order_items    order_id     orders    order_id      714669        0         0.0
+           order_items  product_id   products  product_id      714669        0         0.0
+                orders customer_id  customers customer_id      646945        0         0.0
+                orders         zip  geography         zip      646945        0         0.0
+               returns    order_id     orders    order_id       39939        0         0.0
+               reviews    order_id     orders    order_id      113551        0         0.0
+              payments    order_id     orders    order_id      646945        0         0.0
+             shipments    order_id     orders    order_id      566067        0         0.0
+             inventory  product_id   products  product_id       60247        0         0.0
+  order_items.promo_id    promo_id promotions    promo_id      276316        0         0.0
+order_items.promo_id_2  promo_id_2 promotions    promo_id         206        0         0.0
+
+=== Constraints ===
+                                        check  violations   rows   ok
+                        products.cogs < price           0   2412 True
+shipments only for shipped/delivered/returned           0 566067 True
+  promo discount formula (single-promo items)           0 276110 True
+
+=== Cardinality ===
+          relation                           expected  with_0  with_1  with_many
+ orders<->payments                                1:1       0  646945          0
+orders<->shipments 1:0|1 (shipped/delivered/returned)   80878  566067          0
+  orders<->returns    1:0|many (returned status only)  610883   32261       3801
+  orders<->reviews                           1:0|many  535576  109190       2179
+
+=== Order status ===
+order_status  count
+   delivered 516716
+   cancelled  59462
+    returned  36142
+     shipped  13773
+        paid  13577
+     created   7275
+
+Reconciling order_items -> sales ...
+sales rows: 3833, calc rows: 3833
+merged rows: 3833
+Reconcile stats (Revenue):
+            Revenue  Revenue_calc      rev_diff  rev_pct_err
+count  3.833000e+03  3.833000e+03  3.833000e+03  3833.000000
+mean   4.286584e+06  4.091017e+06  1.955667e+05     5.168462
+std    2.624840e+06  2.568281e+06  3.312617e+05     7.375959
+min    2.798139e+05  2.798139e+05 -1.862645e-09     0.000000
+25%    2.471089e+06  2.337998e+06  0.000000e+00     0.000000
+50%    3.647304e+06  3.489546e+06  0.000000e+00     0.000000
+75%    5.350877e+06  5.108046e+06  3.203672e+05    10.000002
+max    2.090527e+07  2.090527e+07  2.623654e+06    20.000006
+Reconcile stats (COGS):
+               COGS     COGS_calc    cogs_diff  cogs_pct_err
+count  3.833000e+03  3.833000e+03  3833.000000  3.833000e+03
+mean   3.695134e+06  3.695134e+06     0.000011  9.353688e-08
+std    2.219789e+06  2.219789e+06     0.002853  9.284699e-08
+min    2.365763e+05  2.365763e+05    -0.004999  2.736756e-11
+25%    2.150580e+06  2.150580e+06    -0.002459  3.280426e-08
+50%    3.161113e+06  3.161113e+06     0.000024  6.927452e-08
+75%    4.637294e+06  4.637294e+06     0.002425  1.239468e-07
+max    1.653586e+07  1.653586e+07     0.004999  1.030588e-06
+
+=== Test-window classification ===
+            table        column   min_date   max_date classification
+            sales          Date 2012-07-04 2022-12-31     train-only
+sample_submission          Date 2023-01-01 2024-07-01     spans-test
+        customers   signup_date 2012-01-17 2022-12-31     train-only
+       promotions    start_date 2013-01-31 2022-11-18     train-only
+       promotions      end_date 2013-03-01 2022-12-31     train-only
+        inventory snapshot_date 2012-07-31 2022-12-31     train-only
+      web_traffic          date 2013-01-01 2022-12-31     train-only
+           orders    order_date 2012-07-04 2022-12-31     train-only
+        shipments     ship_date 2012-07-04 2022-12-29     train-only
+        shipments delivery_date 2012-07-06 2022-12-31     train-only
+          returns   return_date 2012-07-11 2022-12-31     train-only
+          reviews   review_date 2012-07-10 2022-12-31     train-only

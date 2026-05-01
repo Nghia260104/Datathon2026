@@ -1,0 +1,9 @@
+column_name, type, description
+product_id, int, primary key
+product_name, str, name of the product
+category, str, category to which the product belongs
+segment, str, market segment to which the product belongs
+size, str, size of the product
+color, str, color of the product
+price, float, price of the product
+cogs, float, cost of goods sold for the product

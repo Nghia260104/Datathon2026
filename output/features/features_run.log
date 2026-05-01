@@ -1,0 +1,57 @@
+Building daily index...
+  rows: 4381 (2012-07-04 → 2024-07-01)
+Loading sales...
+Adding calendar...
+Adding holidays...
+Adding regime flags...
+Adding lag features...
+Adding promo features...
+Adding inventory features...
+Adding channel template...
+Adding web traffic template...
+Attaching targets...
+
+Feature table shape: (4381, 86)
+Columns: 86
+
+Leakage check:
+  test_revenue_nonnull: 0
+  test_cogs_nonnull: 0
+  test_promo_n_active_max: 0
+  test_inv_fill_rate_nulls: 0
+  test_inv_stockout_pct_nulls: 0
+  test_inv_sell_through_nulls: 0
+  test_inv_overstock_pct_nulls: 0
+  test_rev_lag_730_nulls: 0
+  test_2023_rev_lag_365_nulls: 0
+  test_2024_rev_lag_365_nulls: 183
+
+Wrote D:\Works\Datathon2026\output\features\daily_features.parquet
+Wrote D:\Works\Datathon2026\output\features\feature_dictionary.csv
+
+Train rows (target available): 3833
+Test rows: 548
+
+Null counts in train rows for top-level features (should be ~0 for calendar/holiday/promo):
+rev_lag_1092                   1092
+cogs_lag_1092                  1092
+rev_lag_730                     730
+cogs_lag_730                    730
+rev_roll90_lag730               730
+rev_roll28_lag730               730
+rev_roll7_lag730                730
+rev_std28_lag365                366
+rev_roll28_lag365               365
+rev_roll7_lag365                365
+rev_roll90_lag365               365
+rev_roll365_lag365              365
+cogs_lag_365                    365
+rev_lag_365                     365
+promo_days_since_last_start     211
+promo_days_to_next_start         43
+cogs_lag_28                      28
+rev_lag_28                       28
+rev_lag_14                       14
+cogs_lag_14                      14
+rev_lag_7                         7
+cogs_lag_7                        7

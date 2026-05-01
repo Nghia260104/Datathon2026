@@ -1,0 +1,10 @@
+products.csv: 
+    cogs < price
+
+promotions.csv:
+    Discount formula:
+        percentage: discount_amount = quantity x unit_price * (discount_value/100)
+        fixed: discount_amount = quantity x discount_value
+
+shipments.csv:
+    Only exists records for shipment with status "shipped", "delivered" or "returned"

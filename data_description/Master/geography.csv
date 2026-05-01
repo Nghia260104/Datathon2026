@@ -1,0 +1,5 @@
+column_name, type, description
+zip, int, postal code (primary key)
+city, str, city name
+region, str, region name
+district, str, district name

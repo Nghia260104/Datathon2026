@@ -1,0 +1,13 @@
+table,column,rows,non_null,min_date,max_date,spans_test,max_in_test
+sales,Date,3833,3833,2012-07-04,2022-12-31,False,False
+sample_submission,Date,548,548,2023-01-01,2024-07-01,True,True
+customers,signup_date,121930,121930,2012-01-17,2022-12-31,False,False
+promotions,start_date,50,50,2013-01-31,2022-11-18,False,False
+promotions,end_date,50,50,2013-03-01,2022-12-31,False,False
+inventory,snapshot_date,60247,60247,2012-07-31,2022-12-31,False,False
+web_traffic,date,3652,3652,2013-01-01,2022-12-31,False,False
+orders,order_date,646945,646945,2012-07-04,2022-12-31,False,False
+shipments,ship_date,566067,566067,2012-07-04,2022-12-29,False,False
+shipments,delivery_date,566067,566067,2012-07-06,2022-12-31,False,False
+returns,return_date,39939,39939,2012-07-11,2022-12-31,False,False
+reviews,review_date,113551,113551,2012-07-10,2022-12-31,False,False

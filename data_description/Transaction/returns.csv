@@ -1,0 +1,8 @@
+column_name, type, description
+return_id, str, primary key
+order_id, int, order identifier (foreign key to orders.csv)
+product_id, int, product identifier (foreign key to products.csv)
+return_date, date, date of the return
+return_reason, str, reason for the return
+return_quantity, int, quantity of items returned
+refund_amount, float, amount to be refunded

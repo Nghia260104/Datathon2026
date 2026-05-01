@@ -1,0 +1,29 @@
+This section is graded based on four independent criteria, each corresponding to a level of analysis in the rubric. The judges will score each criterion individually and then aggregate them.
+
+Scoring Overview:
+```csv (Separated by semicolon)
+Criteria; Description; Max Score
+Visualization Quality; Charts include full titles, axis labels, and legends, appropriate chart types, clear and aesthetic presentation.; 15
+Analytical Depth; Fully covers all four levels: Descriptive → Diagnostic → Predictive → Prescriptive, logical reasoning supported by specific data.;25
+Business Insight; Findings provide practical value, actionable recommendations, clear links between data and business decisions.; 15
+Creativity & Storytelling; Unique perspectives that avoid obvious analysis, coherent narrative flow, purposeful connection of multiple data tables.; 5
+Total Max;;60
+```
+
+Detailed Grading Rubric:
+```csv (Separated by semicolon)
+Criteria; Score Range; Description
+Visualization Quality (15 pts); 13–15 pts; All charts meet professional standards; optimal chart selection for every insight.
+; 8–12 pts; Most charts meet requirements, some lack labels or legends.
+; 0–7 pts; Charts are missing information, difficult to read, or inappropriate for the data.
+Analytical Depth (25 pts); 21–25 pts; Consistently achieves all four levels: Descriptive, Diagnostic, Predictive, and Prescriptive.
+; 14–20 pts; Achieves three levels, Prescriptive analysis remains superficial.
+; 7–13 pts; Primarily limited to Descriptive and Diagnostic levels.
+; 0–6 pts; Only surface-level descriptions, lacks actual analysis.
+Business Insight (15 pts); 13–15 pts; Specific, quantified, and immediately applicable recommendations.
+; 8–12 pts; Recommendations are present but remain generic or broad.
+; 0–7 pts; Lacks a connection to the business context.
+Creativity (5 pts); 4–5 pts; Unique perspectives, effective synthesis of multiple data sources, and a compelling narrative.
+; 2–3 pts; Shows sparks of creativity but lacks consistency.
+; 0–1 pts; Predictable analysis with no standout highlights.
+```

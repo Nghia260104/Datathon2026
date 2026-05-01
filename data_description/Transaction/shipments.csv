@@ -1,0 +1,5 @@
+column_name, type, description
+order_id, int, order identifier (foreign key to orders.csv)
+ship_date, date, date when the shipment was sent
+delivery_date, date, date when the shipment was delivered
+shipping_fee, float, cost of shipping for the shipment (0 if free shipping)

@@ -1,0 +1,12 @@
+table,pk,rows,duplicates,is_unique
+orders,order_id,646945,0,True
+customers,customer_id,121930,0,True
+geography,zip,39948,0,True
+products,product_id,2412,0,True
+promotions,promo_id,50,0,True
+returns,return_id,39939,0,True
+reviews,review_id,113551,0,True
+payments,order_id,646945,0,True
+shipments,order_id,566067,0,True
+inventory,"snapshot_date,product_id",60247,0,True
+sales,Date,3833,0,True

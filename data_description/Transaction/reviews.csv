@@ -1,0 +1,8 @@
+column_name, type, description
+review_id, str, primary key
+order_id, int, order identifier (foreign key to orders.csv)
+product_id, int, product identifier (foreign key to products.csv)
+customer_id, int, customer identifier (foreign key to customers.csv)
+review_date, date, date of the review
+rating, int, rating given by the customer (1 to 5)
+review_title, str, title of the review

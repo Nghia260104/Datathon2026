@@ -1,0 +1,18 @@
+column_name, type, description
+snapshot_date, date, date of inventory snapshot at the end of the month
+product_id, int, product identifier (primary key, foreign key to products.csv)
+stock_on_hand, int, quantity of product available in stock
+units_received, int, quantity of received product
+units_sold, int, quantity of sold product
+stockout_days, int, number of days the product was out of stock
+days_of_supply, int, number of days the current stock will last
+fill_rate, float, percentage of demand met from available inventory
+stockout_flag, bool, flag indicating if the product was out of stock
+overstock_flag, bool, flag indicating if the product is overstocked
+reorder_flag, bool, flag indicating if the product needs to be reordered
+sell_through_rate, float, percentage of available inventory that has been sold
+product_name, str, name of the product
+category, str, category to which the product belongs
+segment, str, market segment to which the product belongs
+year, int, year of snapshot_date
+month, int, month of snapshot_date
